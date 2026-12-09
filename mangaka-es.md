@@ -1,16 +1,16 @@
-# ¡Mangaka! 5 | Renders con aspecto de dibujo a mano
+# Mangaka! 5 | Renders con aspecto de dibujo a mano
 
 Por Gabriel1999 · Categoría: Interfaz · Superhive (antes Blender Market)
 Precio: 2,50 US$ · Más de 700 ventas · 2 valoraciones
 
 ## Convierte tu escena de Blender en una página de manga con un solo clic
 
-¡Mangaka! 5 dibuja tus renders 3D como manga en blanco y negro: líneas de tinta, sombras negras sólidas y tonos de gris limpios. Haz clic en **Draw!** y el siguiente render saldrá como una página terminada. Funciona solo en el compositor, así que tus objetos, materiales y luces nunca se tocan.
+Mangaka! 5 dibuja tus renders 3D como manga en blanco y negro: líneas de tinta, sombras negras sólidas y tonos de gris limpios. Haz clic en *Draw!* y el siguiente render saldrá como una página terminada. Funciona solo en el compositor, así que tus objetos, materiales y luces nunca se tocan.
 
 ▶ Mira la demo de 30 segundos
 
 - **Un clic:** *Draw!* lo configura todo. *Remove* deja tu escena como estaba.
-- **Capas por colección:** el personaje, el coche y el fondo reciben cada uno su propia tinta.
+- **Capas por colección:** el personaje, el auto y el fondo reciben cada uno su propia tinta.
 - **Dos estilos de línea:** *Hard Surface* (superficie dura) para objetos y edificios, *Organic* (orgánico) para personajes, cabello y plantas.
 - **Líneas y tonos como imágenes separadas**, listas para Clip Studio, Krita o Photoshop.
 - **Imágenes fijas y animación:** se dibuja cada fotograma que renderices.
@@ -26,7 +26,7 @@ Precio: 2,50 US$ · Más de 700 ventas · 2 valoraciones
 ## Características
 
 ### Capas: cada parte de la escena entintada a su manera
-Un mangaka no entinta un rostro como entinta un coche. En Mangaka, cada capa es una colección y sus objetos reciben sus propias líneas y tonos. Las capas se apilan como en un programa de dibujo 2D.
+Un dibujante de manga no entinta un rostro como entinta un auto. En Mangaka, cada capa es una colección y sus objetos reciben sus propias líneas y tonos. Las capas se apilan como en un programa de dibujo 2D.
 
 - *Base* es la capa inferior. Dibuja todo lo que no está en otra capa.
 - Añade, elimina, reordena y renombra capas (doble clic) desde la lista.
@@ -35,14 +35,14 @@ Un mangaka no entinta un rostro como entinta un coche. En Mangaka, cada capa es 
 - *Copy Look to All Layers* (copiar aspecto a todas las capas): si estás contento con una capa, pasa sus ajustes al resto.
 
 ### Dos estilos de línea: Hard Surface y Organic
-- **Hard Surface:** contornos limpios que siguen la forma de los objetos, más sombras negras. Ideal para edificios, muebles, vehículos y utilería. Ajustes: *Black Shadows*, *Contour Lines* y *Finish*.
+- **Hard Surface:** contornos limpios que siguen la forma de los objetos, más sombras negras. Ideal para edificios, muebles, vehículos y accesorios. Ajustes: *Black Shadows*, *Contour Lines* y *Finish*.
 - **Organic:** tinta suelta a partir de la luz y la sombra, con una línea de silueta. Ideal para personajes, cabello, plantas y todo lo demasiado detallado para contornos limpios. Ajustes: *Ink* y *Finish*.
 
 ### Revisa líneas y tonos por separado
 Un solo interruptor cambia lo que muestra el render: **Final** (líneas y tonos juntos, la página terminada), **Lines Only** (solo la tinta) o **Tones Only** (solo los grises). Ajusta cada parte sin que la otra estorbe.
 
 ### Ajustes en lenguaje sencillo
-- **Black Shadows (sombras negras):** con qué facilidad las zonas sombreadas se vuelven negro sólido; sombras pequeñas y nítidas o formas amplias de sombra. Las sombras pueden mantenerse iguales a cualquier distancia o desvanecerse lejos de la cámara.
+- **Black Shadows (sombras negras):** con qué facilidad las zonas sombreadas se vuelven negro sólido; sombras pequeñas y nítidas, y formas amplias de sombra. Las sombras pueden mantenerse iguales a cualquier distancia o desvanecerse lejos de la cámara.
 - **Contour Lines (líneas de contorno):** *Simplify Surfaces* suaviza las pequeñas irregularidades, *Corner Line Cutoff* define cuán marcado debe ser un pliegue para recibir una línea, y *Overlap Line Cutoff* controla las líneas donde un objeto pasa por delante de otro.
 - **Ink (Organic):** oscuridad, detalle, simplificación de formas en trazos tipo pincel, cantidad de tinta y grosor de la silueta.
 - **Finish (acabado):** bordes de línea suavizados (o píxeles puramente blancos y negros), sangrado de tinta como si se empapara en el papel, y grosor del contorno exterior.
@@ -55,7 +55,7 @@ Activa *Save Lines and Tones Separately* y cada render escribirá además las l�
 
 ### Seguro para tu escena
 - Mangaka trabaja solo en el compositor. Tus objetos, materiales y luces no se modifican.
-- Construye únicamente sus propios nodos y deja en paz el resto de tu compositor.
+- Construye únicamente sus propios nodos y no toca el resto de tu compositor.
 - *Remove* vuelve a un render normal y conserva tus objetos y colecciones.
 - Si algo se desincroniza, *Repair* reconstruye los nodos de Mangaka.
 
@@ -64,14 +64,14 @@ Toda la interfaz, incluidos todos los botones y descripciones emergentes, está 
 
 ## A quién va dirigido
 
-- Artistas de manga y cómic que construyen fondos, vehículos y utilería en 3D y quieren entintarlos para que combinen con sus páginas.
-- Artistas de Blender que quieren un aspecto NPR en blanco y negro sin construir árboles de nodos del compositor.
-- Animadores que hacen planos de estilo manga y cómics en movimiento, fotograma a fotograma.
+- Artistas de manga y cómic que construyen fondos, vehículos y accesorios en 3D y quieren entintarlos para que combinen con sus páginas.
+- Artistas de Blender que quieren un aspecto de renderizado no fotorrealista (NPR) en blanco y negro sin construir árboles de nodos del compositor.
+- Animadores que hacen planos de estilo manga y cómics en movimiento (*motion comics*), fotograma a fotograma.
 
 ## Requisitos e instalación
 
-- Blender 5.2 o superior. ¡Mangaka! 5 es una extensión de Blender (Blender Extension).
-- **Instalación:** Editar > Preferencias > Obtener extensiones, luego *Instalar desde disco…* y elige el .zip descargado.
+- Blender 5.2 o superior. Mangaka! 5 es una extensión de Blender (Blender Extension).
+- **Instalación:** Editar > Preferencias > Obtener extensiones, luego *Instalar desde el disco…* y elige el .zip descargado.
 - Lo encontrarás en la barra lateral (N) del Editor de imágenes o de la Vista 3D, en la pestaña Mangaka.
 - **Demo gratuita:** prueba la capa base antes de comprar. La versión completa añade capas adicionales y la exportación separada de líneas y tonos. Obtener la demo.
 
@@ -98,28 +98,26 @@ Mangaka trabaja a partir de los pases de render propios de Blender, así que fun
 Mangaka 5 dibuja los tonos como grises limpios que tú eliges, a cualquier resolución. Para las tramas de puntos clásicas, activa *Save Lines and Tones Separately* y aplica tu trama favorita a la imagen de tonos en tu programa de dibujo.
 
 **¿Puedo abrir mis escenas de Mangaka 4?**
-Mangaka 5 es un add-on nuevo, construido desde cero para Blender 5.2. Abre la escena y pulsa *Draw!* para configurarla de nuevo. ¿Sigues con Blender 4.3–4.4? Mangaka 4.1 sigue disponible en las descargas.
+Mangaka 5 es un complemento nuevo, construido desde cero para Blender 5.2. Abre la escena y pulsa *Draw!* para configurarla de nuevo. ¿Sigues con Blender 4.3–4.4? Mangaka 4.1 sigue disponible en las descargas.
 
-**Algo se ve roto.**
-Pulsa *Repair* en el panel de Mangaka. Si el problema persiste, repórtalo aquí indicando tu versión de Blender.
+**Algo parece roto.**
+Pulsa *Repair* en el panel de Mangaka. Si el problema persiste, por favor repórtalo aquí indicando tu versión de Blender.
 
-## Créditos de modelos
-
-«Anime fox girl», de darknessvoid403, y «Toyota AE86 Sprinter Trueno Zenki», de Martin Trafas, y «Japanese Restaurant "Inakaya"», de Jellepostma, se usan bajo licencia Creative Commons Attribution (enlaces originales en Sketchfab: skfb.ly/p9SWH, skfb.ly/6XWEy, skfb.ly/6A6Yv).
+«Anime fox girl» (https://skfb.ly/p9SWH), de darknessvoid403, tiene licencia Creative Commons Atribución (http://creativecommons.org/licenses/b...). «Toyota AE86 Sprinter Trueno Zenki» (https://skfb.ly/6XWEy), de Martin Trafas, tiene licencia Creative Commons Atribución (http://creativecommons.org/licenses/b...). «Japanese Restaurant "Inakaya"» (https://skfb.ly/6A6Yv), de Jellepostma, tiene licencia Creative Commons Atribución (http://creativecommons.org/licenses/b...).
 
 ## ¡Hecho con Mangaka!
 «The Mariano Moreno» · «The Girl in the Sailor Uniform»
 ¿Hiciste algo con Mangaka? ¡Envíalo y podría aparecer aquí!
 
 ## Soporte
-Antes de contactar con soporte, lee las pestañas Documentación y FAQ. ¿Encontraste un error? Repórtalo aquí.
-¿Te gusta el add-on? Apóyame en Patreon · pixiv
+Antes de comunicarte con el soporte, por favor lee las pestañas Documentación y Preguntas frecuentes. ¿Encontraste un error? Repórtalo aquí.
+¿Te gusta el complemento? Apóyame en Patreon · pixiv
 
 ## Registro de cambios
 
 ### 5.0.0: Reconstruido desde cero
 **Novedades**
-- Creado para Blender 5.2 como Blender Extension, sobre el nuevo compositor.
+- Creado para Blender 5.2 como extensión de Blender, sobre el nuevo compositor.
 - Nuevo motor de dibujo con dos estilos de línea: *Hard Surface* (contornos y sombras negras) y *Organic* (tinta a partir de luz y sombra, con silueta).
 - Las capas ahora son colecciones. Se acabó emparentar objetos a empties: elige una colección o pulsa *Add Selected Objects to Layer*.
 - Una lista de capas completa: añadir, eliminar, reordenar, renombrar con doble clic y ocultar (las capas ocultas se renderizan más rápido).
@@ -140,7 +138,7 @@ Antes de contactar con soporte, lee las pestañas Documentación y FAQ. ¿Encont
 **Cambiado**
 - Los modos de línea Basic y Advanced se sustituyen por Hard Surface y Organic.
 - Los tonos son grises limpios que tú eliges, ya sin el límite de 600 DPI. Se eliminaron las tramas de puntos en mosaico 60L/40L/20L y las imágenes de tono personalizadas. Usa la imagen de tonos separada para añadir tramas de puntos en tu programa de dibujo.
-- El descarte por distancia y por luz basado en niebla (*mist*) se sustituye por *Fade Out Distance* para las sombras y *Lighten Far Away* para los tonos.
+- El descarte por distancia y el descarte por luz basados en niebla (*mist*) se sustituyen por *Fade Out Distance* para las sombras y *Lighten Far Away* para los tonos.
 - Requiere Blender 5.2 o superior. Para Blender 4.3–4.4, usa Mangaka 4.1.
 
 ### Versiones anteriores
@@ -148,8 +146,8 @@ Antes de contactar con soporte, lee las pestañas Documentación y FAQ. ¿Encont
 - **4.0**, la edición definitiva: detección de líneas rediseñada, mejor interfaz, y «clipping» renombrado a «culling». Corregidos dos errores al eliminar.
 - **3.0**, el sistema de capas: capas Cryptomatte, modos de línea Basic/Advanced, contorno y silueta.
 - **2.1**: añadido el ajuste de grosor de línea.
-- **2.0**, ¡MANGAKA!: reescritura completa. Añadidos el descarte por distancia, tonos RGB y tramas personalizables (60L, 40L, 20L a 600 DPI).
+- **2.0**, MANGAKA!: reescritura completa. Añadidos el descarte por distancia, tonos RGB y tramas personalizables (60L, 40L, 20L a 600 DPI).
 - **1.0 – 1.3**: primeras versiones, como Manga Converter.
 
 ---
-**Detalles del producto:** Compatible con Blender Extension: sí · Versión de Blender: 5.2 · Tipo de extensión: add-on · Motores de render: Cycles, Eevee · Licencia: GPL · Publicado hace casi 5 años · Etiquetas: lineart, anime, japan, 3d, artistic, rendering, compositor, manga converter, blender-compositor, japanese
+**Detalles del producto:** Compatible con Blender Extension: sí · Versión de Blender: 5.2 · Tipo de extensión: add-on · Motores de render: Cycles, Eevee · Licencia: GPL · Publicado hace casi 5 años
